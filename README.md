@@ -56,3 +56,7 @@ Provide the encrypted binary sequence and the same key used during encryption.
 The project explores binary data manipulation, key-dependent transformations and the implementation of reversible algorithms using Python. It provided an opportunity to independently design and implement a complete encryption/decryption workflow.
 
 **Note:** This is an independently developed experimental algorithm for educational purposes. It has not been designed or tested as a secure alternative to established cryptographic standards and should not be used to protect sensitive information.
+
+## Disclaimer
+
+For privacy reasons not all files have been uploaded to the repository
